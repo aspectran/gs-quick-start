@@ -45,7 +45,7 @@
         <maven.compiler.release>21</maven.compiler.release>
         <maven.compiler.parameters>true</maven.compiler.parameters>
 
-        <aspectran.version>9.8.4</aspectran.version>
+        <aspectran.version>9.9.0-SNAPSHOT</aspectran.version>
     </properties>
 
     <dependencies>
@@ -56,13 +56,13 @@
         </dependency>
         <dependency>
             <groupId>com.aspectran</groupId>
-            <artifactId>aspectran-web</artifactId>
+            <artifactId>aspectran-web-servlet</artifactId>
             <version>${aspectran.version}</version>
         </dependency>
         <dependency>
             <groupId>jakarta.servlet</groupId>
             <artifactId>jakarta.servlet-api</artifactId>
-            <version>6.0.0</version>
+            <version>6.1.0</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
@@ -110,7 +110,7 @@
             </plugin>
             <plugin>
                 <artifactId>maven-resources-plugin</artifactId>
-                <version>3.3.1</version>
+                <version>3.5.0</version>
             </plugin>
             <plugin>
                 <artifactId>maven-clean-plugin</artifactId>
